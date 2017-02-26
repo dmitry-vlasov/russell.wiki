@@ -11,10 +11,12 @@ Theories may be enclosed into each other:
         ...
         theory B {
             ...
+            theorem X () {
+            } 
         }
         ...
     }
 
-The reference to an entity in the theory of interest is made with the dot-separated style:
+The reference to an entity in the theory of interest is made with the dot-separated style (from the example above):
 
-    thm A.B.th5
+    thm A.B.X() |- ... ;;
