@@ -1,4 +1,4 @@
-Here the description of Russell language is given.
+Russell language overview.
 
 1. [Comments](https://github.com/dmitry-vlasov/russell/wiki/Comments) single- and multi-line
 2. [Expressions](https://github.com/dmitry-vlasov/russell/wiki/Expressions) and their grammar
