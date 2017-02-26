@@ -1,4 +1,4 @@
-Constants are declared with a 'constant' syntactic construction, like:
+**Constants** are declared with a 'constant' syntactic construction, like:
 
     constant {
         symbol → ;; 
