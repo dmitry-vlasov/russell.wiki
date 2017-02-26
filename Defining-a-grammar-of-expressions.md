@@ -1,6 +1,8 @@
 Russell uses context-free grammar of expressions, which is supplied by user. Up to now, it's a user's responsibility to provide appropriate grammar. In particular, it must be non-left-recursive and unambiguous. If future the ability to handle left-recursive grammars may be added, but yet this possibility is unavailable.
 
-Expressions in Russell consist of non-replaceable symbols (constants) and replaceable symbols (variables).  **Constants** are declared with a 'constant' syntactic construction, like:
+Expressions in Russell consist of non-replaceable symbols (constants) and replaceable symbols (variables). 
+
+**Constants** are declared with a 'constant' syntactic construction, like:
 
     constant {
         symbol → ;; 
@@ -27,5 +29,16 @@ Here three types are declared: `wff`, `class` and `set`. The last type declarati
 Here variable `x`  of type `t` is declared. A list of variables may be declared simultaneously without `var`
 keyword, like:
 
-    <x1> : <t1>, <x2> : <t_2>, ... , <xn> : <t_n>
+    <x1> : <t1>, <x2> : <t2>, ... , <xn> : <tn>
+
+**Rules** of grammar are declared in the following manner:
+
+    rule wi (ph : wff, ps : wff) {
+        term : wff = # ( ph → ps ) ;;
+    }
+    rule wal (ph : wff, x : set) {
+        term : wff = # ∀ x ph ;;
+    }
+
+`rule` - is a keyword for the rule construction, followed by a rule name and a list of variables. Then the body of the rule is placed in the braces. The body of the rule is started with the keyword `term`, which states, that the following expression is used as a term, but not as a proposition, and after a colon there is a _type_ of the rule - it's left-side non-terminal. The string, which actually gives a right-side of the rule is placed between `#` and `;;` keywords. When forming a rule, the names of variables are replaced with their types.
 
