@@ -10,7 +10,7 @@ Russell language overview.
 4. [Definitions](https://github.com/dmitry-vlasov/russell/wiki/Definitions): the derivative concepts
 5. [Proof](https://github.com/dmitry-vlasov/russell/wiki/Proofs) language of Russell
 6. [Disjointed](https://github.com/dmitry-vlasov/russell/wiki/Disjointed-variables) variables
-7. [Theories](https://github.com/dmitry-vlasov/russell/wiki/Theories) are essentially namespaces
+7. [Theories](https://github.com/dmitry-vlasov/russell/wiki/Theories): are essentially namespaces
 8. [Import](https://github.com/dmitry-vlasov/russell/wiki/Import) of external files
 
 
