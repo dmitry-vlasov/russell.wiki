@@ -26,8 +26,8 @@ Here three types are declared: `wff`, `class` and `set`. The last type declarati
 
     var <x> : <t> ;;
 
-Here variable `x`  of type `t` is declared. A list of variables may be declared simultaneously without `var`
-keyword, like:
+Here variable `x`  of type `t` is declared. A list of variables may be declared simultaneously, skipping `var`
+keyword and separating individual declarations with comma, like:
 
     <x1> : <t1>, <x2> : <t2>, ... , <xn> : <tn>
 
